@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FurniCraft</title>
+    <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+    
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo-wrap">
+        <svg width="40" height="40" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="110" cy="110" r="92" fill="#2563eb" stroke="#2563eb" stroke-width="6"/>
+          <circle cx="110" cy="110" r="72" fill="#2563eb" />
+          <path d="M83 80 V140 M83 80 H120 M83 105 H112" 
+                fill="none" stroke="#f3f4f6" stroke-width="8" stroke-linecap="round"/>
+          <path d="M141 86 Q118 86 118 110 T141 134" 
+                fill="none" stroke="#f3f4f6" stroke-width="8" stroke-linecap="round"/>
+        </svg>
+        <a href="#" class="logo">FurniCraft</a>
+      </div>
+                
+                <div class="nav-links">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#shop" class="nav-link">Shop</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                    <div class="cart-btn" id="cart-btn">
+                        <span>Cart</span>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </div>
+                </div>
+
+                <button class="mobile-menu-btn" id="mobile-menu-btn">☰</button>
+            </nav>
+        </div>
+    </header>
+
+ 
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content animate-fade">
+                <h1>Transform Your Space with Premium Furniture</h1>
+                 <p>Discover our curated collection of modern, stylish, and comfortable furniture pieces that bring elegance and functionality to every corner of your home.</p>
+                <a href="#shop" class="btn btn-primary">Shop Now</a>
+            </div>
+        </div>
+        <div class="hero-bg">
+            <img src="images/hero-img.png" alt="Minimalist home interior with modern furniture and decor in a light-filled space" />
+        </div>
+    </section>
+   <section class="categories" id="categories">
+  <div class="categories__container">
+    <div class="categories__header">
+      <h2>Signature Categories</h2>
+      <p>Explore our diverse range of furniture categories designed to meet all your home decoration needs</p>
+    </div>
+
+    <div class="categories__grid" id="shop">
+
+    <article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/sofa.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Sofas</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Luxe Corner Haven</h3>
+    <p> elegance with unmatched comfort for every corner.</p>
+    <p class="price">$699.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="1" 
+      data-name="Luxe Corner Haven" 
+      data-price="699.99" 
+      data-image="images/sofa.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/sofa1.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Sofas</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Pure Essence Sofa</h3>
+    <p>Minimalist beauty with lasting comfort in a timeless profile</p>
+    <p class="price">$399.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="2" 
+      data-name="Pure Essence Sofa" 
+      data-price="399.99" 
+      data-image="images/sofa1.avi">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/sofa2.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Sofas</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Eterna Circle Lounger</h3>
+    <p>Circular charm that blends style and comfort in every seat</p>
+    <p class="price">$899.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="3" 
+      data-name="Eterna Circle Lounger" 
+      data-price="899.99" 
+      data-image="images/sofa2.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/sofa3.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Sofas</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Unity Comfort Couch</h3>
+    <p>Expansive design with cozy support for gatherings that last</p>
+    <p class="price">$999.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="4" 
+      data-name="Unity Comfort Couch" 
+      data-price="599.99" 
+      data-image="images/sofa3.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/bed.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Beds</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Modern Wingback Bed</h3>
+    <p>A bold statement blending coziness with sophistication</p>
+    <p class="price">$1299.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="5" 
+      data-name="Modern Wingback Bed" 
+      data-price="1299.99" 
+      data-image="images/bed.avif ">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/bed1.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Beds</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Minimalist Low-Profile Bed</h3>
+    <p>Clean lines designed for modern simplicity</p>
+    <p class="price">$999.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="6" 
+      data-name="Minimalist Low-Profile Bed" 
+      data-price="999.99" 
+      data-image="images/bed1.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/bed2.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Beds</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Sleek Canopy Frame</h3>
+    <p>Adds height and elegance without overwhelming the room</p>
+    <p class="price">$1099.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="7" 
+      data-name="Sleek Canopy Frame" 
+      data-price="1099.99" 
+      data-image="images/bed2.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/bed7.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Beds</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Scandinavian Wooden Bed</h3>
+    <p>Natural warmth crafted with timeless Nordic style</p>
+    <p class="price">$1199.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="8" 
+      data-name="Scandinavian Wooden Bed" 
+      data-price="1199.99" 
+      data-image="images/bed7.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/bed4.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Beds</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Tufted Velvet Bed</h3>
+    <p>Luxurious texture with a touch of classic charm</p>
+    <p class="price">$1099.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="9" 
+      data-name="Tufted Velvet Bed" 
+      data-price="1099.99" 
+      data-image="images/bed4.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/bed5.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Beds</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Japanese Tatami Bed</h3>
+    <p>Inspired by Zen design for ultimate calm</p>
+    <p class="price">$1399.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="10" 
+      data-name="Japanese Tatami Bed" 
+      data-price="1399.99" 
+      data-image="images/bed5.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/bed6.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Beds</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Floating Platform Bed</h3>
+    <p>Creates a sleek illusion of hovering luxury</p>
+    <p class="price">$1299.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="11" 
+      data-name="Floating Platform Bed" 
+      data-price="1299.99" 
+      data-image="images/bed6.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/table.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Dining</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Modern Dining Table</h3>
+    <p>Perfect centerpiece for family meals and gatherings</p>
+    <p class="price">$599.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="12" 
+      data-name="Modern Dining Table" 
+      data-price="599.99" 
+      data-image="images/table.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/table1.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Dining</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Rustic Farmhouse Table</h3>
+    <p>Warm wooden charm for cozy family meals</p>
+    <p class="price">$699.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="13" 
+      data-name="Rustic Farmhouse Table" 
+      data-price="699.99" 
+      data-image="images/table1.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/table3.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Dining</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Snow Pearl Dining</h3>
+    <p>Elegant white table offering timeless modern charm</p>
+    <p class="price">$799.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="14" 
+      data-name="Snow Pearl Dining" 
+      data-price="799.99" 
+      data-image="images/table3.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/table4.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Dining</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Olive Charm Dining</h3>
+    <p>Natural earthy vibe with subtle green style</p>
+    <p class="price">$499.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="15" 
+      data-name="Olive Charm Dining" 
+      data-price="499.99" 
+      data-image="images/table4.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/table5.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Dining</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Obsidian Luxe Table</h3>
+    <p>Bold black elegance with modern sophistication</p>
+    <p class="price">$499.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="16" 
+      data-name="Obsidian Luxe Table" 
+      data-price="499.99" 
+      data-image="images/table5.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/chairs.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Chairs</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Rustic Haven Chair</h3>
+    <p>Modern comfort with timeless elegant design</p>
+    <p class="price">$299.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="17" 
+      data-name="Rustic Haven Chair" 
+      data-price="299.99" 
+      data-image="images/chairs.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/chairs1.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Chairs</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Ebon Aura Chair</h3>
+    <p> Sleek black design with timeless appeal</p>
+    <p class="price">$599.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="18" 
+      data-name="Ebon Aura Chair" 
+      data-price="599.99" 
+      data-image="images/chairs1.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/chairs2.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Chairs</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Caramel Crest Chair</h3>
+    <p> Soft light-brown shade for natural comfort</p>
+    <p class="price">$299.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="19" 
+      data-name="Caramel Crest Chair" 
+      data-price="299.99" 
+      data-image="images/chairs2.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/chair3.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Chairs</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Ashford Modern Chair</h3>
+    <p>Minimalist gray style with versatile charm</p>
+    <p class="price">$399.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="20" 
+      data-name="Ashford Modern Chair" 
+      data-price="399.99" 
+      data-image="images/chair3.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/offctable.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Tables</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Nova Executive Table</h3>
+    <p>Premium executive table inspiring leadership, elegance, confidence, and productivity.</p>
+    <p class="price">$499.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="21" 
+      data-name="Nova Executive Table" 
+      data-price="499.99" 
+      data-image="images/offctable.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/offctable1.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Tables</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Zenith WorkDesk</h3>
+    <p>Sleek modern desk enhancing productivity with minimalist functional design</p>
+    <p class="price">$499.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="22" 
+      data-name="Zenith WorkDesk" 
+      data-price="499.99" 
+      data-image="images/offctable1.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/offctable2.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Tables</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>AeroEdge Table</h3>
+    <p>Lightweight office table offering comfort, durability, and stylish efficiency</p>
+    <p class="price">$299.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="23" 
+      data-name="v" 
+      data-price="299.99" 
+      data-image="images/offctable2.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+<article class="cat-card">
+  <div class="cat-card__image">
+    <img src="images/offctable3.avif" alt="Contemporary dining table with chairs">
+    <div class="cat-card__overlay">
+      <a href="#" class="btn btn--outline btn--light">Explore Tables</a>
+    </div>
+  </div>
+  <div class="cat-card__info">
+    <h3>Orbit DeskPro</h3>
+    <p>Smart workstation crafted for focus, clarity, balance, performance, productivity, and innovation.</p>
+    <p class="price">$499.99</p>
+    <button 
+      class="btn btn--primary add-to-cart" 
+      data-id="24" 
+      data-name="Orbit DeskPro" 
+      data-price="499.99" 
+      data-image="images/offctable3.avif">
+      Add to Cart
+    </button>
+  </div>
+</article>
+
+    </div>
+  </div>
+</section>
+     
+
+<section id="about" class="about">
+  <div class="container">
+    <div class="about-content">
+      <div class="about-text">
+        <h2>About <span>Furnicraft</span></h2>
+        <p>
+          At <strong>Furnicraft</strong>, we believe that furniture is more than 
+          just wood and fabric — it’s about creating a lifestyle. 
+          From modern sofas to elegant dining sets, we craft every piece 
+          with comfort, durability, and timeless design in mind.
+        </p>
+        <p>
+          Our mission is to transform houses into homes with furniture 
+          that blends beauty with functionality. With years of experience 
+          and a passion for design, we are your trusted partner in 
+          creating spaces you’ll love.
+        </p>
+        <a href="#shop" class="btn-primary">Shop Now</a>
+      </div>
+      <div class="about-image">
+        <img src="images/aboutimg.avif" alt="Modern Furniture Showcase">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+ <section id="blog" class="blog-section">
+  <div class="container">
+    <h2 class="section-title">Interior Insights & Guides</h2>
+    <div class="blog-grid">
+      <div class="blog-card">
+        <img src="images/blog-img.avif" alt="Living Room Tips">
+        <div class="blog-card-content">
+          <h3>Expert Tips for a Blissful Living Room</h3>
+          <p>Learn how to arrange your furniture and decor for maximum comfort and style.</p>
+          <a href="#" class="btn-read">Read More</a>
+        </div>
+      </div>
+      <div class="blog-card">
+        <img src="images/blog-img4.avif" alt="Furniture Maintenance">
+        <div class="blog-card-content">
+          <h3>Furniture Maintenance</h3>
+          <p>Keep your furniture looking new with these simple care tips.</p>
+          <a href="#" class="btn-read">Read More</a>
+        </div>
+      </div>
+      <div class="blog-card">
+        <img src="images/blog-img2.avif" alt="Small Space Design">
+        <div class="blog-card-content">
+          <h3>Maximizing Small Spaces</h3>
+          <p>Smart furniture choices and layout ideas for small apartments.</p>
+          <a href="#" class="btn-read">Read More</a>
+        </div>
+      </div>
+       <div class="blog-card">
+        <img src="images/blog-img3.avif" alt="Small Space Design">
+        <div class="blog-card-content">
+          <h3>Perfect Color Matching Guide</h3>
+          <p>Harmonize shades to create warm, vibrant, stylish spaces..</p>
+          <a href="#" class="btn-read">Read More</a>
+        </div>
+      </div>
+       <div class="blog-card">
+        <img src="images/blog-img1.avif" alt="Small Space Design">
+        <div class="blog-card-content">
+          <h3>Wood and Material Tips</h3>
+          <p>Select strong, elegant, and lasting materials for furniture.</p>
+          <a href="#" class="btn-read">Read More</a>
+        </div>
+      </div>
+      <div class="blog-card">
+        <img src="images/blog-img5.avif" alt="Furniture Maintenance">
+        <div class="blog-card-content">
+          <h3>Top Bedroom Furniture Essentials</h3>
+          <p>Smart designs ensure comfort, style, and restful peaceful nights.</p>
+          <a href="#" class="btn-read">Read More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why-choose" class="why-choose">
+  <div class="container">
+    <h2 class="section-title">Why Choose Us</h2>
+    <p class="section-subtitle">Experience the difference with our premium furniture & services</p>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <img src="https://img.icons8.com/ios-filled/100/000000/delivery--v2.png" alt="Free Delivery">
+        <h3>Free Delivery</h3>
+        <p>We provide free and fast delivery at your doorstep with utmost care.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="https://img.icons8.com/ios-filled/100/000000/medal.png" alt="Quality Guarantee">
+        <h3>Quality Guarantee</h3>
+        <p>Our furniture is crafted with the finest materials ensuring durability.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="https://img.icons8.com/ios-filled/100/000000/design.png" alt="Custom Design">
+        <h3>Custom Design</h3>
+        <p>Personalize your furniture to perfectly match your home style.</p>
+      </div>
+        
+
+      <div class="service-card">
+        <img src="https://img.icons8.com/ios-filled/100/000000/verified-account.png" alt="Warranty">
+        <h3>Warranty</h3>
+        <p>Enjoy peace of mind with warranty on all our furniture items.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <h2 class="section-title">Get in Touch</h2>
+    <p class="section-subtitle">
+      Have questions or want to know more about our furniture collections?  
+      Reach out to us anytime.
+    </p>
+
+    <div class="contact-grid">
+      <!-- Contact Details -->
+      <div class="contact-info">
+        <h3>Contact Information</h3>
+        <ul>
+          <li><strong>📍 Address:</strong> 123 Furni Street, City Center</li>
+          <li><strong>📞 Phone:</strong> +92 300 1234567</li>
+          <li><strong>📧 Email:</strong> support@furnicraft.com</li>
+        </ul>
+      </div>
+
+      <!-- Contact Form -->
+      <form class="contact-form">
+        <div class="form-group">
+          <input type="text" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+          <textarea placeholder="Your Message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" id="close-cart">×</button>
+        </div>
+
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be added here dynamically -->
+            <div class="cart-empty">
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+
+        <div class="cart-total">
+            <span>Total:</span>
+            <span id="cart-total">$0</span>
+        </div>
+
+        <button class="btn btn-primary checkout-btn">Proceed to Checkout</button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>MinimalShop</h3>
+                    <p>Elevating everyday essentials with thoughtful design and quality craftsmanship.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Shop</h3>
+                    <ul class="footer-links">
+                        <li class="footer-link"><a href="#">All Products</a></li>
+                        <li class="footer-link"><a href="#">New Arrivals</a></li>
+                        <li class="footer-link"><a href="#">Best Sellers</a></li>
+                        <li class="footer-link"><a href="#">Special Offers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>About</h3>
+                    <ul class="footer-links">
+                        <li class="footer-link"><a href="#">Our Story</a></li>
+                        <li class="footer-link"><a href="#">Sustainability</a></li>
+                        <li class="footer-link"><a href="#">Careers</a></li>
+                        <li class="footer-link"><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Connect</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">f</a>
+                        <a href="#" class="social-link">t</a>
+                        <a href="#" class="social-link">i</a>
+                        <a href="#" class="social-link">in</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2023 MinimalShop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="shop.js"></script>
+</body>
+</html>
